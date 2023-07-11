@@ -4,7 +4,7 @@ Based on Catena / NXP semiconductors API.
 
 It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers.
 
-## Quick start guide
+## Getting started
 
 ### Setup
 If you want to setup your device please hold during device boot:
