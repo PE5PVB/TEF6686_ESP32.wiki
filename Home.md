@@ -1,5 +1,37 @@
-Welcome to the TEF6686_ESP32 wiki!\
-Here we will provide all documentation and tutorials about using / installing the software
+# TEF6686_ESP32 
+Advanced Tuner software for NXP TEF668x tuners with ESP32 board
+Based on Catena / NXP semiconductors API.
+
+It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers.
+
+## Quick start guide
+
+### Setup:
+If you want to setup your device please hold during device boot:
+
+- **BW** button to change rotary encoder direction
+- **Mode** button the flip screen
+- **Band** button to calibrate analogue S-meter
+- **Rotary** button to switch between normal and optical rotary encoder
+
+### Manual:
+
+**Screensaver triggered**
+
+- BAND SHORT PRESS: Wakeup Screen
+- BAND LONG PRESS: Wakeup Screen
+- ROTARY CHANGE: Wakeup Screen
+
+**Screensaver disabled**
+
+- BAND SHORT PRESS: Switch band
+- BAND LONG PRESS: Open advanced RDS viewer
+- ROTARY SHORT PRESS: Set stepsize or navigate
+- ROTARY LONG PRESS: Toggle iMS & EQ
+- MODE SHORT PRESS: Switch between auto/manual or exit menu
+- MODE LONG PRESS: Open menu
+- BW SHORT PRESS: Switch bandwidth setting
+- BW LONG PRESS: Switch mono, or auto stereo
 
 
 **Work in progress...**
