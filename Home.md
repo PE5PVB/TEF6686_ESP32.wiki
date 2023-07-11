@@ -6,7 +6,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 
 ## Quick start guide
 
-### Setup:
+### Setup
 If you want to setup your device please hold during device boot:
 
 - **BW** button to change rotary encoder direction
@@ -14,7 +14,7 @@ If you want to setup your device please hold during device boot:
 - **Band** button to calibrate analogue S-meter
 - **Rotary** button to switch between normal and optical rotary encoder
 
-### Manual:
+### Manual
 
 **Screensaver triggered**
 
