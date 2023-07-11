@@ -1,8 +1,27 @@
+**Disclaimer: This Wiki is still work in progress. It may not contain all informations about the software**
+
+***
+
+
 **TEF6686_ESP32** - Advanced Tuner software for NXP TEF668x tuners with ESP32 board
 Based on Catena / NXP semiconductors API.
 
-It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers.
+It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers on the Internet.
 
+## Features
+
+- Frequency range: 65-108MHz and 144kHz-27MHz AM
+- Connection with RDS Spy and XDR-GTK over Wi-Fi
+- Almost **all** RDS data
+- Automatic / manual scan
+- Squelch function
+- Battery level indicator
+- S-meter and modulation indicator
+- Various themes
+- Many languages
+- FullSearchRDS function *(only TEF6687/9)*
+
+And many more...
 ## Getting started
 
 ### Setup
@@ -33,4 +52,3 @@ If you want to setup your device please hold during device boot:
 - BW LONG PRESS: Switch mono, or auto stereo
 
 
-**Work in progress...**
