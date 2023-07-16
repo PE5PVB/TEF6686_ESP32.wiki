@@ -20,6 +20,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 - Various themes
 - Many languages
 - FullSearchRDS function *(only TEF6687/9)*
+- AF switching
 
 And many more...
 ## Getting started
