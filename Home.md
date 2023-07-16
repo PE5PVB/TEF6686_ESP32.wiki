@@ -21,6 +21,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 - Many languages
 - FullSearchRDS function *(only TEF6687/9)*
 - AF switching
+- Memory presets
 
 And many more...
 ## Getting started
