@@ -1,7 +1,7 @@
 # Downloading
 There are two ways of downloading our software:
 ## Releases
-Download the code from [Releases page](https://github.com/PE5PVB/TEF6686_ESP32/releases/) - this code isn't the latest. But it is the most stable one.\
+Download the code from [Releases page](https://github.com/PE5PVB/TEF6686_ESP32/releases/) - this code may not be the latest. But it is the most stable one.\
 Remember to choose your proper version. ARS version is provided to AmateurRadioShop's kit that are selled there. Otherwise just download version without ARS in the name.
 ## Source code
 If you want to have the newest code download whole source code. There are 2 ways to do this.\
