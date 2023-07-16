@@ -11,7 +11,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 ## Features
 
 - Frequency range: 65-108MHz and 144kHz-27MHz AM
-- Connection with RDS Spy and XDR-GTK over Wi-Fi
+- Connection with RDS Spy, XDR-GTK and StationList over Wi-Fi
 - Almost **all** RDS data
 - Automatic / manual scan
 - Squelch function
