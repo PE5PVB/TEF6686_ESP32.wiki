@@ -3,7 +3,7 @@ In order to get into menu hold MODE button.\
 Below we put all available entries that are available to change with a short explanation.
 ## Page 1
 - **Volume** - audio output level
-- **Converter Offset** - local oscillator frequency of any used converter)
+- **Converter Offset** - local oscillator frequency of any used converter
 - **Low band edge** - lowest frequency that you can tune into
 - **High band edge** - highest frequency that you can tune into
 - **Level offset** - deviation of the signal meter due to cable losses or antenna amplifier/converter gain
