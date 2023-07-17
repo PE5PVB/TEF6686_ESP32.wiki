@@ -35,8 +35,8 @@ Below we put all available entries that are available to change with a short exp
 - **Audio output** -
 - **FM OIRT 30 kHz steps** -
 ## Page 4
-- **Theme** -
-- **About software** -
+- **Theme** - choose UI theme
+- **About software** - some information about authors of the code
 - **Power options** -
 - **FM default stepsize** -
 - **Screensaver** -
