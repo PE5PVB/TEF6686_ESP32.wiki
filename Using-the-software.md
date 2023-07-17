@@ -10,4 +10,32 @@ Below we put all available entries that are available to change with a short exp
 - **High Cut corner frequency** - cut-off frequency for high tones at low signal strengths
 - **High Cut threshold** - belongs to the previous option, this is the signal value below which the previous option must become active
 - **Low Level threshold** - if signals become very weak, data crosstalk of the entire circuit can become audible in the sound. With this option you can delay the data stream for low signal strengths, ideal for DX
-- **Display brightness** - TFT contrast 
+- **Display brightness** - TFT contrast
+- **Language** - choose UI language
+- **Show RDS errors** -
+- **Softmute FM** -
+- **Softmute AM** -
+- **Beep at band edge** -
+- **Region** -
+- **Show underscore in RDS** -
+- **USB mode** -
+- **Wi-Fi active** -
+- **Configure Wi-Fi** -
+- **Stationlist client IP** -
+- **Show SW wavelength** -
+- **RDS filter** -
+- **Show PI errors** -
+- *Show squelch** -
+- **Modulation meter** -
+- **AM Noise blanker** -
+- **FM Noise blanker** -
+- **Audio output** -
+- **FM OIRT 30 kHz steps** -
+- **Theme** -
+- **About software** -
+- **Power options** -
+- **FM default stepsize** -
+- **Screensaver** -
+- **AM RF Level offset** -
+- **Signalmeter unit** -
+- **Use AF** -
