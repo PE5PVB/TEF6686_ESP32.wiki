@@ -21,8 +21,8 @@ Below we put all available entries that are available to change with a short exp
 - **Region** -
 - **Show underscore in RDS** -
 - **USB mode** -
-- **Wi-Fi active** -
-- **Configure Wi-Fi** -
+- **Wi-Fi active** - Wi-Fi connection switch
+- **Configure Wi-Fi** - Wi-Fi connection configuration manager
 ## Page 3
 - **Stationlist client IP** -
 - **Show SW wavelength** -
