@@ -1,6 +1,7 @@
 # Menu entries
 In order to get into menu hold MODE button.\
 Below we put all available entries that are available to change with a short explanation.
+##Page 1
 - **Volume** - audio output level
 - **Converter Offset** - local oscillator frequency of any used converter)
 - **Low band edge** - lowest frequency that you can tune into
@@ -11,6 +12,7 @@ Below we put all available entries that are available to change with a short exp
 - **High Cut threshold** - belongs to the previous option, this is the signal value below which the previous option must become active
 - **Low Level threshold** - if signals become very weak, data crosstalk of the entire circuit can become audible in the sound. With this option you can delay the data stream for low signal strengths, ideal for DX
 - **Display brightness** - TFT contrast
+##Page 2
 - **Language** - choose UI language
 - **Show RDS errors** -
 - **Softmute FM** -
@@ -21,6 +23,7 @@ Below we put all available entries that are available to change with a short exp
 - **USB mode** -
 - **Wi-Fi active** -
 - **Configure Wi-Fi** -
+##Page 3
 - **Stationlist client IP** -
 - **Show SW wavelength** -
 - **RDS filter** -
@@ -31,6 +34,7 @@ Below we put all available entries that are available to change with a short exp
 - **FM Noise blanker** -
 - **Audio output** -
 - **FM OIRT 30 kHz steps** -
+##Page 4
 - **Theme** -
 - **About software** -
 - **Power options** -
