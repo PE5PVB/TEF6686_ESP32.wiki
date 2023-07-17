@@ -1,6 +1,6 @@
 # Menu entries
 In order to get into menu hold MODE button.\
-Below we put all available entries that are available to change with a short explanation.
+Below we put all available entries that you can change with a short explanation.
 ## Page 1
 - **Volume** - audio output level
 - **Converter Offset** - local oscillator frequency of any used converter
