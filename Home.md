@@ -34,6 +34,14 @@ If you want to setup your device please hold during device boot:
 - **Band** button to calibrate analogue S-meter
 - **Rotary** button to switch between normal and optical rotary encoder
 
+#### Connecting analog signal meter
+```
+                      to meter
+                          |
+                R         V
+  IO27 -------=====-----=====---|
+               1 k     5 k POT
+```
 ### Manual
 
 **Screensaver triggered**
