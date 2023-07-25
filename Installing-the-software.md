@@ -22,7 +22,6 @@ Then click OK button
 4. Search for ESP32 it should pop up (by Espressif Systems). Then click install
 5. After installing close the window by clicking OK.
 6. Select again Tools > Board and from ESP32 list search for ESP32 Dev Module. Then select it.
-7. Also go to Tools and select "Huge APP..." in Partition Scheme
 
 Now extract your previously downloaded code to folder named TEF6686_ESP32
 1. Double-click on TEF6686_ESP32.ino file to open it in Arduino IDE.
