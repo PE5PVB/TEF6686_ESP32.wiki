@@ -46,19 +46,19 @@ If you want to setup your device please hold during device boot:
 
 **Screensaver triggered**
 
-- BAND SHORT PRESS: Wakeup Screen
-- BAND LONG PRESS: Wakeup Screen
-- ROTARY CHANGE: Wakeup Screen
+- **BAND SHORT PRESS**: Wakeup Screen
+- **BAND LONG PRESS**: Wakeup Screen
+- **ROTARY CHANGE**: Wakeup Screen
 
 **Screensaver disabled**
 
-- BAND SHORT PRESS: Switch band
-- BAND LONG PRESS: Open advanced RDS viewer
-- ROTARY SHORT PRESS: Set stepsize or navigate
-- ROTARY LONG PRESS: Toggle iMS & EQ
-- MODE SHORT PRESS: Switch between auto/manual or exit menu
-- MODE LONG PRESS: Open menu
-- BW SHORT PRESS: Switch bandwidth setting
-- BW LONG PRESS: Switch mono, or auto stereo
+- **BAND SHORT PRESS**: Switch band
+- **BAND LONG PRESS**: Open advanced RDS viewer
+- **ROTARY SHORT PRESS**: Set stepsize or navigate
+- **ROTARY LONG PRESS**: Toggle iMS & EQ
+- **MODE SHORT PRESS**: Switch between auto/manual or exit menu
+- **MODE LONG PRESS**: Open menu
+- **BW SHORT PRESS**: Switch bandwidth setting
+- **BW LONG PRESS**: Switch forced mono, or auto stereo
 
 
