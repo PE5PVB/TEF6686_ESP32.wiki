@@ -43,3 +43,7 @@ Below we put all available entries that you can change with a short explanation.
 - **AM RF Level offset** -
 - **Signalmeter unit** - select unit that is used to measure signal level of current station that you are tuned into
 - **Use AF** - use RDS AF (Alternative Frequencies) function to search and switch to better quality frequency of the radiostation you are already tuned into
+- **Select FM Band** - select FM bands that will be selectable via BAND button
+- **Select AM Band** - select AM bands that will be selectable via BAND button
+## Page 5
+- **Model selector** -
