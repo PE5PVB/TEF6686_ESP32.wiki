@@ -4,11 +4,9 @@
 
 
 **TEF6686_ESP32** - Advanced Tuner software for NXP TEF668x tuners with ESP32 board
-Based on Catena / NXP semiconductors API.
-
-It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers on the Internet.\
-![TEF6686_ESP32 v.2.0 software](https://s7.fmdx.pl/random/tefdown2.jpg)
-
+Based on Catena / NXP semiconductors API.\
+![TEF6686_ESP32 v.2.0 software](https://s7.fmdx.pl/random/tefdown2.jpg)\
+It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers on the Internet.
 ## Features
 
 - Frequency range: 65-108MHz and 144kHz-27MHz AM
