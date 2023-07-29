@@ -73,3 +73,7 @@ Now extract your previously downloaded code to folder named TEF6686_ESP32
 4. Now you can turn on tuner and enjoy the new software!
 
 *BOOT button location may differ depending on your tuner version
+
+
+***
+###### [More information about installing ESP32](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/ ) 
