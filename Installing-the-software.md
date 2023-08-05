@@ -52,7 +52,7 @@ Now extract your previously downloaded code to folder named TEF6686_ESP32
 -  **ALL OTHER SETTINGS SHOULD BE REMARKED!**
 - If you experience QRM noise nearby 90 MHz please consider lowering SPI_FREQUENCY value.
 4. Now we are ready to compile the code. Click "Verify" button (first on the top left) to verify our code. It should compile your sketch and give "Done compiling" message.
-5. Select proper COM port. Tools > Port (If you are not sure which port should you select move to step 4a).
+5. Select proper COM port. Tools > Port (If you are not sure which port should you select move to step 5a).
 - Press WIN+R and type ``devmgmt.msc`` or just run your Device Manager.
 - Hold your BOOT button* on your ESP32 and plug USB cable from ESP to your computer
 - Your ESP32 should pop-up in Ports section with port name in the brackets that you need to select in Arduino IDE
