@@ -43,10 +43,7 @@ Now extract your previously downloaded code to folder named TEF6686_ESP32
 #define TFT_CS          5
 #define TFT_DC          17
 #define TFT_RST         16
-#define SPI_FREQUENCY   10000000
-
-#define LOAD_FONT7
-#define LOAD_GFXFF
+#define SPI_FREQUENCY   7500000
 #define SMOOTH_FONT
 ```
 -  **ALL OTHER SETTINGS SHOULD BE REMARKED!**
