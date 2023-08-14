@@ -18,7 +18,7 @@ Below we put all available entries that you can change with a short explanation.
 - **Softmute FM** -
 - **Softmute AM** -
 - **Beep at band edge** - make beep sound when you tune away from band edge that you set
-- **Region** - change RDS decoding mode. RDBS (USA) or RDS (Europe)
+- **Region** - change RDS decoding mode. RDBS (USA) or RDS (Europe) and de-emphasis 50 µs (Europe) or 75 µs (USA)
 - **Show underscore in RDS** - show underscore characters in RDS
 - **USB mode** - 
 - **Wi-Fi active** - Wi-Fi connection switch
