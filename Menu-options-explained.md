@@ -2,10 +2,10 @@
 ## Model selector
 This option will allow some default functions to be preset for the selected model.
 
-## Allow tuning during screensaver
+### Allow tuning during screensaver
 When set to ON the screensaver won't be de-activated while tuning
 
-## Dynamic SPI speed
+### Dynamic SPI speed
 Here you can change the communication speed with the display, can be usefull if a disturbtion caused by the data to the display occurs
 
 # Audio Settings
