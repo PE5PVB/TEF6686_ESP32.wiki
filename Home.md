@@ -32,6 +32,7 @@ If you want to setup your device please hold during device boot:
 - **Mode** button the flip screen
 - **Band** button to calibrate analogue S-meter
 - **Rotary** button to switch between normal and optical rotary encoder
+- **Band + Rotary** Set all settings back to defaults
 
 #### Connecting analog signal meter
 ```
@@ -57,7 +58,7 @@ If you want to setup your device please hold during device boot:
 - **ROTARY LONG PRESS**: Toggle iMS & EQ
 - **MODE SHORT PRESS**: Switch between auto/manual or exit menu
 - **MODE LONG PRESS**: Open menu
-- **BW SHORT PRESS**: Switch bandwidth setting
-- **BW LONG PRESS**: Switch forced mono, or auto stereo
+- **BW SHORT PRESS**: Switch forced mono, or auto stereo
+- **BW LONG PRESS**: Switch bandwidth, hold button and use rotary to select value
 
 
