@@ -60,7 +60,7 @@ Set the time when the radio will go to stand-by. This option is to reduce batter
 Set the threshold for RDS error processing. The higher value, the higher change RDS parsing contains errors. Can be useful on disturbed FM signals
 
 ### Region
-Set the RDS region. When switched to USA the PTY will be changed to RBDS and also a callsign will be shown under the PI code.
+Set the RDS region. When switched to America the PTY will be changed to RBDS and also a callsign will be shown under the PI code.
 
 ### Show underscore in RDS
 This will replace <space> with underscores in PS and RT texts.
