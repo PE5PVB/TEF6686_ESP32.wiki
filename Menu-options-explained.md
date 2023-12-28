@@ -141,7 +141,7 @@ Antenna attenuator setting for AM
 
 # Connectivity
 ### USB Mode
-Set to XDRGTK or RDS Spy. When XDRGTK baudrate is set to 115200 bps. When set to RDS Spy baudrate is set to 19200 bps.
+Set if you want to conntect to XDRGTK or RDS Spy when using USB. When switched to XDRGTK, the baudrate is set to 115200 bps. When switched to RDS Spy, the baudrate is 19200 bps.
 
 ### Wi-Fi Active
 Enable or disable the WiFi connection. When connection, your IP address is shown on this line.
