@@ -16,7 +16,9 @@ This will allow you to set the default volume level. Useful for DIY radios witho
 When switched ON, you will here a beep when band edge is reached. You will also hear a beep when the edge of a shortwave band is reached.
 
 ### Audio output
-The radio is capable of having full MPX output on the audio jack. Useful for analyzing stereo and RDS signals. For normal use, leave it on STEREO.
+The radio is capable of having full MPX output on the audio jack. Useful for analyzing stereo and RDS signals. Note, that the left channel is mono and only the right channel is full MPX.
+
+For normal use, leave it on STEREO.
 
 ### Set high cut corner frequency
 When High cut threshold is triggered a soft reduction of high tones will be applied. You can set the corner frequency here.
