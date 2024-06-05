@@ -32,7 +32,7 @@ If you want to setup your device please hold during device boot:
 - **Mode** button the flip screen
 - **Band** button to calibrate analogue S-meter
 - **Rotary** button to switch between normal and optical rotary encoder
-- **Band + Rotary** Set all settings back to defaults
+- **Bandwidth + Rotary** Set all settings back to defaults
 
 #### Connecting analog signal meter
 ```
