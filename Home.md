@@ -38,6 +38,7 @@ If you want to setup your device please hold during device boot:
 - **Band** button to calibrate analogue S-meter
 - **Rotary** button to switch between normal and optical rotary encoder
 - **BW + Mode** buttons to calibrate touch screen
+- **BW + Band** buttons to toggle screen inversion
 - **BW + Rotary** buttons to set all settings back to default values
 
 #### Connecting analog signal meter
