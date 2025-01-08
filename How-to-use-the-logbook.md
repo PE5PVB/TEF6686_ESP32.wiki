@@ -1,5 +1,3 @@
-### TEF Logbook
-
 Your TEF receiver has a build in logbook which is available from software version v2.20.
 
 ## Add a station to the logbook
