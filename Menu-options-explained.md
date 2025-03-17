@@ -1,7 +1,6 @@
 # Main Settings
 ### Model selector
-_Base, Portable, Portable Touch_
-Select the right radio type. Base is mostly used for DIY models. If your radio has a touchscreen, choose Portable Touch. Don't forget to calibrate the touch screen before it can be used. 
+_Base, Portable, Portable Touch_ Select the right radio type. Base is mostly used for DIY models. If your radio has a touchscreen, choose Portable Touch. Don't forget to calibrate the touch screen before it can be used. 
 
 ### Stop screen wake on tune
 _On/Off_
