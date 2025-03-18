@@ -1,1 +1,1 @@
-Work in progress
+This software is provided "as is" without any warranty of any kind, either expressed or implied. The developers and contributors are not responsible for any damages, malfunctions, or unintended behavior that may result from using this software. Use it at your own risk.
