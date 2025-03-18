@@ -4,13 +4,13 @@
 
 
 **TEF6686_ESP32** - Advanced Tuner software for NXP TEF668x tuners with ESP32 board
-Based on Catena / NXP semiconductors API.\
+
 ![TEF6686_ESP32 v.2.0 software](https://s2.mateuszz.pl/random/tefnew.jpg)!\
 It's dedicated to projects based on original PE5PVB's boards and to chinese clones that are sold by many sellers on the Internet.
 ## Features
 
 - Frequency range: 65-108MHz and 144kHz-27MHz AM
-- Connection with RDS Spy, XDR-GTK and StationList over Wi-Fi
+- Connection with RDS Spy, XDR-GTK, fmdx-webserver and StationList over Wi-Fi
 - Almost **all** RDS data
 - Automatic / manual scan
 - Squelch function
@@ -18,7 +18,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 - S-meter and modulation indicator
 - Various themes
 - Many languages
-- FullSearchRDS function *(only TEF6687/9)*
+- FullSearch RDS function *(only TEF6687/9)*
 - FMSI Stereo Improvement *(only TEF6687/9)*
 - AF switching
 - Memory presets
