@@ -163,6 +163,10 @@ Reduces volume when static is detected.
 **Range:** _Off/50-150%_
 Reduces noise interference.
 
+## AM Antenna gain
+**Range:** _Off/36dB_
+Set antennagain of an active SW antenna. This will prevent overloads.
+
 ## Scan Sensitivity
 **Range:** _1-30_
 Adjusts sensitivity for auto-tuning.
