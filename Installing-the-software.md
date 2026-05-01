@@ -88,4 +88,4 @@ Now extract your previously downloaded code to folder named TEF6686_ESP32
 
 ***
 ###### [More information about installing ESP32](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/ ) 
-###### [Video tutorial about installing and updating the software](https://www.youtube.com/watch?v=7xOAJlPjzFE)
+###### [Video tutorial about installing and updating the software](https://www.youtube.com/watch?v=cXZ5rHwfRz4)
