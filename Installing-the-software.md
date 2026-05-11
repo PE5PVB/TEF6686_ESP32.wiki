@@ -36,7 +36,7 @@ Now extract your previously downloaded code to folder named TEF6686_ESP32
 - Don't extract downloaded ZIP files. Move to Arduino IDE and select Sketch > Include Library > Add .ZIP library
 ![](https://cdn-0.tutorial45.com/wp-content/uploads/2017/09/5-add-arduino-library.png)
 - Select downloaded libraries. After adding 3 libraries you can move to the next step.
-2. In the Arduino IDE Board Manager set the Partition scheme to Huge APP. (3MB APP / 1MB SPIFFS)
+2. In the Arduino IDE Board Manager set the Partition scheme to **Custom**.
 ![](https://s7.fmdx.pl/random/scheme.png)
 3. Modifying TFT_eSPI configuration. If you done that before please move to the next step.
 -  Open your User_Setup.h file (located in Documents/Arduino/libraries/TFT_eSPI folder) with these values:
