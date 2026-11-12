@@ -40,6 +40,7 @@ If you want to setup your device please hold during device boot:
 - **BW + Mode** buttons to calibrate touch screen
 - **BW + Band** buttons to toggle screen inversion
 - **BW + Rotary** buttons to set all settings back to default values
+- **Mode + Rotary** buttons to toggle ARS or normal display mode
 
 #### Connecting analog signal meter
 ```
