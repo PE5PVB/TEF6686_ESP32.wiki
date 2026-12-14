@@ -5,7 +5,7 @@ In the main menu, you'll find "FM DX Options."
 Explanation of all the settings:
 
 ## Start DX scanning
-This option starts the scan. You can also start the scan from normal radio mode by toggling the Mode button until you see "MEM" and pressing the band button. During the scan, "MEM" will start to flash.
+This option starts the scan. You can also start the scan from normal radio mode by toggling the Mode button until you see "MEM" and pressing the band button. During the scan, "MEM" will start to flash. On FM and OIRT the [spectrum view](How-to-use-the-spectrum-view) opens with the scan and shows what the scan finds on every frequency.
 
 ## Begin scanning memory channels
 Choose the first memory channel from the range of memory channels you want to use with the scanner. Only FM and OIRT memory channels will be used.
