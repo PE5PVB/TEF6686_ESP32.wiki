@@ -12,6 +12,8 @@ If you are Windows user or you just don't have git installed on your PC just dow
 # Compiling
 **If you downloaded code from Releases page you can just skip this part.**
 
+**Attaky Radio?** The steps for the Attaky Core (ESP32-S3) are on [Installing the software on the Attaky Radio](Installing-the-software-on-the-Attaky-Radio).
+
 **Make sure to use esp32 boardmanager v3.x.xx.**
 
 We recommend using [Arduino IDE](https://www.arduino.cc/en/software/) for compiling the code. If you don't have it installed please visit official Arduino's website to download it.\
