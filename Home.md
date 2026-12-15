@@ -87,5 +87,6 @@ IO15: (2V~3.3V] → 4M
 - **BW SHORT PRESS**: Switch forced mono, or auto stereo
 - **BW LONG PRESS**: Switch bandwidth, hold button and use rotary to select value
 - **BW + MODE**: Open the [spectrum view](How-to-use-the-spectrum-view)
+- **BW + BAND**: On shortwave, open the metre band grid (also with a tap on the metre band label on the touch models)
 
 

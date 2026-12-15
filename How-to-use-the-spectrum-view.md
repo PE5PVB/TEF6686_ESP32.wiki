@@ -20,7 +20,7 @@ The sweep steps through the band with the resolution of the zoom level: 100 kHz 
 | **Rotary** turn | Tune, with the step size of the main screen |
 | **Rotary** short | Next zoom level (whole band, then three narrower windows) |
 | **Rotary** long | Peak hold on or off. The highest level of every column stays as a line; a marker at the left of the strip shows it is on |
-| **BAND** short | Next band, or the next metre band on shortwave |
+| **BAND** short | Next band. On shortwave it opens the metre band grid instead: fifteen tiles from 160 m to 11 m, turn or press **BAND** to move, press the rotary or tap a tile to go there, **MODE** to leave it |
 | **BAND** long | Auto scale off or on. It is on when the view opens: the weakest reading of the sweep sits at the bottom of the plot and the strongest at the top, with at least 10 dB between them, and the scale labels are in the active colour. Off, the scale is fixed from 0 to 80 dBuV. During a sweep a change applies when the sweep ends |
 | **MODE** | Close the spectrum view |
 
@@ -29,7 +29,7 @@ On the touch models:
 | Touch | Function |
 |---|---|
 | Tap on the plot | Tune to that frequency |
-| Tap on the frequency | Next band |
+| Tap on the frequency | Next band, or the metre band grid on shortwave |
 | Hold the frequency | Sweep again |
 | Tap on the measurement strip | Show the PTY instead of the quality values, and back |
 | Tap on the bandwidth badge | Open the bandwidth selector |
