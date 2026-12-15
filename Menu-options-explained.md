@@ -106,7 +106,7 @@ Select the unit for signal measurement.
 Displays the clock when available.
 
 ## Theme & Font
-Customize the display's theme and font style.
+Customize the display's theme and font style. The theme list ends with the [theme editor](How-to-use-the-theme-editor), where you make up to three themes of your own.
 
 ---
 

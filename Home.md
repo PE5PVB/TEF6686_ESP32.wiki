@@ -16,7 +16,7 @@ It's dedicated to projects based on original PE5PVB's boards and to chinese clon
 - Squelch function
 - Battery level indicator
 - S-meter and modulation indicator
-- Various themes
+- Various themes and a [theme editor](How-to-use-the-theme-editor) for your own
 - Many languages
 - FullSearch RDS function *(only TEF6687/9)*
 - FMSI Stereo Improvement *(only TEF6687/9)*
