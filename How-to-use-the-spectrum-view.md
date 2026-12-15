@@ -8,7 +8,7 @@ Press **BW + MODE** together on the main screen. The sweep starts at once, while
 The view does not open while the screen is off, while the menu, the advanced RDS screen, the AF screen, the RDS statistics, the frequency input or the memory store function is active, on the air band, and during a scan from XDR-GTK.
 
 ## The plot
-The band runs from left to right between the two frequencies printed at the ends of the measurement strip. The scale on the left is in the unit chosen in the display settings. The colour runs from blue for a weak signal through green and yellow to red for a strong one, the same in every theme. A white column marks the tuned frequency.
+The band runs from left to right between the two frequencies printed at the ends of the measurement strip. The scale on the left is in the unit chosen in the display settings. The sweep measures through the narrowest filter, 56 kHz on FM and 3 kHz on AM, so a strong station does not spill into the neighbouring columns; the bandwidth you had chosen comes back when the sweep ends. The colour runs from blue for a weak signal through green and yellow to red for a strong one, the same in every theme. A white column marks the tuned frequency.
 
 The sweep steps through the band with the resolution of the zoom level: 100 kHz over the whole FM band, 50 kHz on OIRT, 9 or 10 kHz on LW and MW and 5 kHz on shortwave, where the sweep covers the current metre band. Zooming in narrows the window around the tuned frequency and refines the step down to 10 kHz on FM and 1 kHz on the AM bands. Audio is muted while a sweep runs.
 
@@ -21,7 +21,7 @@ The sweep steps through the band with the resolution of the zoom level: 100 kHz 
 | **Rotary** short | Next zoom level (whole band, then three narrower windows) |
 | **Rotary** long | Peak hold on or off. The highest level of every column stays as a line; a marker at the left of the strip shows it is on |
 | **BAND** short | Next band, or the next metre band on shortwave |
-| **BAND** long | Back to the main band |
+| **BAND** long | Auto scale off or on. It is on when the view opens: the weakest reading of the sweep sits at the bottom of the plot and the strongest at the top, with at least 10 dB between them, and the scale labels are in the active colour. Off, the scale is fixed from 0 to 80 dBuV. During a sweep a change applies when the sweep ends |
 | **MODE** | Close the spectrum view |
 
 On the touch models:
