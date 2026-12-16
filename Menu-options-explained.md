@@ -139,6 +139,18 @@ Enables automatic frequency switching for better reception.
 **Options:** _On/Off_
 Automatically arranges the AF list by frequency.
 
+## Show raw RT
+**Options:** _On/Off_
+Off keeps the previous radiotext on screen until the new one has been received completely. On shows the radiotext and the long PS as they come in: the text builds up segment by segment, is not cut at the end marker and the control codes are shown RDS Spy style as <0D>, <00>, <0A> and so on in a different colour. The logbook, the UDP output and the web interface keep using the clean text.
+
+## Fast PS
+**Options:** _Off/Initial/Always_
+Shows the PS without waiting for a second identical run. Initial does so only for the first PS after tuning, Always for every change.
+
+## Show long PS
+**Options:** _Off/On/PS + LPS_
+Shows the long PS (RDS group 15A) in place of the eight character PS when the station sends one. Longer names scroll. PS + LPS scrolls the PS and the long PS together, separated by a vertical bar.
+
 ---
 
 # FM & AM Settings
